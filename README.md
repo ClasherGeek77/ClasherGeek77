@@ -1,79 +1,57 @@
-<div align="center">
+# Ted
 
-# Hi, I'm Ted 👋
+I turn software developers into product engineers who test their own work.
 
-**QA Lead · Automation Architect · Educator**
+QA lead at GigRadar.io until 8 December 2026. Previously Senior QA Automation at JULO. I have trained 80+ QA professionals.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teddy-lioner/)
-[![IEEE](https://img.shields.io/badge/IEEE-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/author/37089631442)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lionertdy@gmail.com)
+**Open to work from 8 December 2026.** Email: lionertdy@gmail.com
 
-</div>
+- LinkedIn: https://www.linkedin.com/in/ted-qa/
+- Portfolio: https://clashergeek77.github.io/portofolio/
+- IEEE: https://ieeexplore.ieee.org/author/37089631442
 
----
+## repositories
 
-### 👨‍💻 About Me
+Each repository has its own README: what it is, what to install, how to run it, what you should see. Start with the boilerplate that matches your tool.
 
-QA Lead at **GigRadar.io**, previously at **JULO**, **Tokopedia**, and **Stickearn**. I build industrial-grade automation pipelines and mentor engineers into automation roles. M.CompSci w/ research in AI time-series forecasting.
+### test automation boilerplates
 
-- 🧑‍🏫 Trained **80+ QA professionals** and transitioned entire manual QA teams to automation
-- 🔧 Deep expertise in **Selenium, Katalon, Appium, Pytest, Docker, GitHub Actions**
-- 📊 Research background in **ML, forecasting, and DevOps tooling**
+| repository | what it is |
+| --- | --- |
+| https://github.com/ClasherGeek77/pytest_web_boilerplate | browser tests in Python with pytest |
+| https://github.com/ClasherGeek77/pytest_api_boilerplate | API tests in Python with pytest |
+| https://github.com/ClasherGeek77/pytest_android_boilerplate | Android tests with Appium and pytest |
+| https://github.com/ClasherGeek77/pytest_ios_boilerplate | iOS simulator tests with Appium and pytest |
+| https://github.com/ClasherGeek77/katalon_web_boilerplate | browser tests in Katalon Studio |
+| https://github.com/ClasherGeek77/katalon_api_boilerplate | API tests in Katalon Studio |
+| https://github.com/ClasherGeek77/katalon_android_boilerplate | Android tests in Katalon Studio |
+| https://github.com/ClasherGeek77/katalon_ios_boilerplate | iOS simulator tests in Katalon Studio |
+| https://github.com/ClasherGeek77/locust_boilerplate | load tests in Python with Locust |
 
----
+### targets and tools for practice
 
-### 🏅 Role & Stack
+| repository | what it is |
+| --- | --- |
+| https://github.com/ClasherGeek77/reqresin_clone | local clone of the reqres.in practice API (port 40000) |
+| https://github.com/ClasherGeek77/saucedemo_clone | local clone of the saucedemo shop site (port 50000) |
+| https://github.com/ClasherGeek77/mobile_app_mock | Flutter test app for the mobile boilerplates (fork), APK and simulator build in the releases |
+| https://github.com/ClasherGeek77/mock_proxy_django | mock proxy: mitmproxy in front, Django rule manager |
+| https://github.com/ClasherGeek77/bruno_collection | API request collection for Bruno |
+| https://github.com/ClasherGeek77/postman_collection | API request collection for Postman |
 
-![QA Lead](https://img.shields.io/badge/QA%20Lead-Expert-6f42c1?style=flat-square)
-![Automation Architect](https://img.shields.io/badge/Automation%20Architect-Principal-0d6efd?style=flat-square)
-![Mentor](https://img.shields.io/badge/Mentor-80%2B%20Trained-20c997?style=flat-square)
+### environment and infrastructure
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Katalon](https://img.shields.io/badge/Katalon-1DB6C3?style=flat-square)
-![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+| repository | what it is |
+| --- | --- |
+| https://github.com/ClasherGeek77/jmeter_performance_security_testing | JMeter load plans and an OWASP ZAP session |
+| https://github.com/ClasherGeek77/linux_qa_environment_setup_script | shell scripts that set up a QA workstation on Ubuntu |
+| https://github.com/ClasherGeek77/uiautomatorviewer_docker_novnc | UI Automator Viewer in a browser through Docker and noVNC (fork) |
+| https://github.com/ClasherGeek77/wsl_docker_immich_hotspot_server | Windows laptop as a photo server and Wi-Fi hotspot with WSL, Docker and Immich |
 
----
+### training and study
 
-### 📊 GitHub Analytics
-
-<table width="100%"><tr>
-<td><img src="./metrics/stats.svg" alt="GitHub Stats" /></td>
-<td><img src="./metrics/languages.svg" alt="Top Languages" /></td>
-</tr></table>
-
----
-
-### 🚀 Projects
-
-#### 🧪 Test Automation
-
-| Project | Stack |
-|---------|-------|
-| 🌐 [Selenium Parallel Execution Framework](https://github.com/ClasherGeek77/selenium-parallel-execution-framework) | Selenium · Pytest · Docker |
-| 🐾 [Petstore API Automation](https://github.com/ClasherGeek77/api-automation-petstore-swagger) | Python · Pydantic · Allure |
-| 🤖 [Katalon CI/CD Engine](https://github.com/ClasherGeek77/katalon-github-actions-ci) | Katalon · GitHub Actions |
-| 📱 [Android E2E Automation](https://github.com/ClasherGeek77/katalon-mobile-automation-framework) | Katalon · Appium |
-
-#### 📊 Research & ML
-
-| Project | Focus |
-|---------|-------|
-| ⚡ [Electricity Forecasting](https://github.com/ClasherGeek77/UNI-ml-electricity-forecasting-prophet) | Prophet · Time Series |
-| 🧠 [ML Data Analysis](https://github.com/ClasherGeek77/UNI-ml-csv-data-analysis) | Pandas · Scikit-Learn |
-
-#### ⚙️ DevOps & Tooling
-
-| Project | What it does |
-|---------|-------------|
-| 🐳 [UI Automator Viewer in Browser](https://github.com/ClasherGeek77/uiautomatorviewer-docker-novnc) | Docker + noVNC — no local Java setup needed |
-| 🐧 [Linux QA Environment Setup](https://github.com/ClasherGeek77/linux-qa-environment-setup-script) | 1-click Ubuntu → testing powerhouse |
-| 🛡️ [JMeter + OWASP Demo](https://github.com/ClasherGeek77/jmeter-performance-security-testing) | Performance & security testing playground |
-
----
-
-> *"I don't just automate tests. I build testers."*
+| repository | what it is |
+| --- | --- |
+| https://github.com/ClasherGeek77/qa_training | four small training projects: Katalon API and web, Python, Git |
+| https://github.com/ClasherGeek77/uni | 17 university projects, one folder each |
+| https://github.com/ClasherGeek77/portofolio | portfolio site |
