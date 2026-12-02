@@ -20,6 +20,7 @@ Each repository has its own README: what it is, what to install, how to run it, 
 | --- | --- |
 | https://github.com/ClasherGeek77/pytest_web_boilerplate | browser tests in Python with pytest |
 | https://github.com/ClasherGeek77/pytest_api_boilerplate | API tests in Python with pytest |
+| https://github.com/ClasherGeek77/pytest_boilerplate_datadriven | data-driven API tests in Python with pytest: JSON rows, one run per row |
 | https://github.com/ClasherGeek77/pytest_android_boilerplate | Android tests with Appium and pytest |
 | https://github.com/ClasherGeek77/pytest_ios_boilerplate | iOS simulator tests with Appium and pytest |
 | https://github.com/ClasherGeek77/katalon_web_boilerplate | browser tests in Katalon Studio |
