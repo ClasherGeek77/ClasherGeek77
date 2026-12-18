@@ -7,7 +7,7 @@ QA lead at GigRadar.io until 8 December 2026. Previously Senior QA Automation at
 **Open to work from 8 December 2026.** Email: teddy@lioner.my.id
 
 - LinkedIn: https://www.linkedin.com/in/ted-qa/
-- Portfolio: https://clashergeek77.github.io/portofolio/
+- Portfolio: https://teddy.lioner.my.id/
 - IEEE: https://ieeexplore.ieee.org/author/37089631442
 
 ## repositories
